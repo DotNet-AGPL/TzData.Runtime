@@ -141,6 +141,12 @@ dotnet pack src/TzData.Runtime/TzData.Runtime.csproj -c Release -o nupkg
 dotnet pack src/TzData.Runtime.AutoInit/TzData.Runtime.AutoInit.csproj -c Release -o nupkg
 ```
 
+## 交流
+
+扫码加微信（添加时请备注 TzData.Runtime）：
+
+<img src="docs/images/wechat-xh.png" alt="微信二维码" width="240" />
+
 ## License
 
 - Managed code and build scripts: Apache-2.0 (see `LICENSE`).
